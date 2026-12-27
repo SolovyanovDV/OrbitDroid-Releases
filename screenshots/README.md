@@ -1,6 +1,6 @@
 # Как запустить приложения Android в Windows
 
-[← OrbitDroid для Windows](../README.md) · [Скачать установщик](https://github.com/SolovyanovDV/OrbitDroid-Releases/releases/latest/download/OrbitDroid-Setup.exe)
+[← OrbitDroid для Windows](https://github.com/SolovyanovDV/OrbitDroid) · [Скачать установщик](https://github.com/SolovyanovDV/OrbitDroid/releases/latest/download/OrbitDroid-Setup.exe)
 
 Скриншоты сделаны в OrbitDroid 1.7 с Android 15. В этом примере библиотека на русском языке, а приложения Android на английском. Язык приложений зависит от настроек Android.
 
